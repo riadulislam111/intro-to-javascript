@@ -122,3 +122,77 @@
 
 // module task 7
 
+// let number1 = 50;
+// let number2 = 8;
+
+// let addition = number1 + number2;
+// let subtraction = number1 - number2;
+// let multiplication = number1 * number2;
+// let division = number1 / number2;
+// let modulus = number1 % number2;
+// console.log("Number 1:", number1);
+// console.log("Number 2:", number2);
+
+// console.log("Addition:", addition);
+// console.log("Subtraction:", subtraction);
+// console.log("Multiplication:", multiplication);
+// console.log("Division:", division);
+// console.log("Modulus:", modulus);
+
+
+// module task 8
+
+// let score = 50;
+
+// score+=10;
+// console.log(score);
+// score-+5;
+// console.log(score);
+// score*=2;
+// console.log(score);
+// score/= 5;
+// console.log(score);
+// score %= 4;
+// console.log(score);
+
+// module task 9
+
+let price = 200;
+let quantity = 3;
+let discount = 10;
+
+// let totalPrice = price * quantity;
+// let discountAmount = ;
+// let finalPrice = totalPrice - discountAmount;
+// console.log("Final Price:", finalPrice);
+// console.log("Discount:", discountAmount)
+// console.log("Total Price:", totalPrice);
+
+// let totalPrice = price * quantity;
+// let discountAmount = (totalPrice * discount) / 100;
+// let finalPrice = totalPrice - discountAmount;
+
+// console.log("Final Price:", finalPrice);
+// console.log("Discount:", discountAmount);
+// console.log("Total Price:", totalPrice);
+
+// module task 10
+let x = 20;
+let y = 5;
+console.log(x-y)
+
+let language = "JavaScript";
+console.log(typeof language);
+
+let isOnline = false;
+console.log(typeof isOnline);
+
+
+let num = 10;
+num += 5;
+console.log(num);
+
+let a = 30;
+let b = 7;
+console.log(a % b);
+
