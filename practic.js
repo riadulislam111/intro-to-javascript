@@ -177,22 +177,42 @@ let discount = 10;
 // console.log("Total Price:", totalPrice);
 
 // module task 10
-let x = 20;
-let y = 5;
-console.log(x-y)
+// let x = 20;
+// let y = 5;
+// console.log(x-y)
 
-let language = "JavaScript";
-console.log(typeof language);
+// let language = "JavaScript";
+// console.log(typeof language);
 
-let isOnline = false;
-console.log(typeof isOnline);
+// let isOnline = false;
+// console.log(typeof isOnline);
 
 
-let num = 10;
-num += 5;
-console.log(num);
+// let num = 10;
+// num += 5;
+// console.log(num);
 
-let a = 30;
-let b = 7;
-console.log(a % b);
+// let a = 30;
+// let b = 7;
+// console.log(a % b);
 
+
+
+// module task 11
+
+let fullName = "John Doe";
+let age = 22;
+let country = "Bangladesh";
+let favoriteLanguage = "JavaScript";
+let dreamJob = "Full-Stack Developer";
+let yearsToGoal = 1;
+let isLearningJS = true;
+
+console.log("MY PROFILE");
+console.log("Name:", fullName);
+console.log("Age:", age);
+console.log("Country:", country);
+console.log("Favorite Language:", favoriteLanguage);
+console.log("Dream Job:", dreamJob);
+console.log("Years to Reach Goal:", yearsToGoal);
+console.log("Learning JavaScript:", true);
