@@ -22,3 +22,72 @@
  * 
  * 
  */
+
+
+// Essential Math
+// let a = 10;
+// let b = 3;
+
+// console.log(a + b);
+// console.log(a - b);
+// console.log(a * b);
+// console.log(a / b);
+// console.log(a % b);
+// console.log(a ** b);
+
+// Order of Operations
+// console.log(2 + 3 * 4);
+// console.log((2 + 3) * 4);
+
+// Comparisons
+10 > 5
+10 < 5
+10 >= 10
+10 <= 9
+10 === 10
+10 !== 5
+
+
+// Even and Odd Numbers
+// if (num % 2 === 0) {
+//     console.log("Even");
+// }else {
+//     console.log("Odd");
+// }
+
+
+// Increment and Decrement
+// let count = 5;
+
+// count++;
+// count--;
+
+// console.log(count);
+
+
+// Percentages
+// let price = 200;
+// let discount = 20;
+
+// let finalPrice = price - (price * discount / 100);
+
+// console.log(finalPrice);
+
+
+// Random Number
+
+// Math.random();
+// Math.floor(Math.random() * 10);
+
+// Rounding Numbers
+
+// Math.round(4.6);
+// Math.floor(4.9);
+// Math.ceil(4.1);
+
+
+// Maximum and Minimum
+// Math.max(10, 50, 20);
+// Math.min(10, 50, 20);
+
+
