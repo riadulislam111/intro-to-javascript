@@ -52,13 +52,73 @@
 
 // module task 3
 
-let studentName = "Alex Johnson";
-let age = 20;
-let country = "Bangladesh";
-let isStudent = true;
+// let studentName = "Alex Johnson";
+// let age = 20;
+// let country = "Bangladesh";
+// let isStudent = true;
 
 
-console.log("Student Name:", studentName);
-console.log("Age:", age);
-console.log("Country:", country);
-console.log("Is Student:", isStudent);
+// console.log("Student Name:", studentName);
+// console.log("Age:", age);
+// console.log("Country:", country);
+// console.log("Is Student:", isStudent);
+
+
+// module task 4
+
+// let a = 100;
+// let b = "Programming";
+// let c = true;
+// let d = false;
+// let e = 3.1416;
+
+// console.log("a:", typeof a);
+// console.log("b:", typeof b);
+// console.log("c:", typeof c);
+// console.log("d:", typeof d);
+// console.log("e:", typeof e);
+
+
+// module task 5
+
+// valid : 
+//  firstName 
+//  user123
+//  _total
+//  Sprice 
+//  First_Name 
+
+//   invalid:
+//   123user 
+   
+
+// my-name
+// let 
+
+// valid names 
+// let firstName = "Alex";
+// let First_Name = "Alex";
+// let user123 = 1;
+// let $price = 19.99;
+// let _total = 0;
+
+// console.log(firstName, First_Name, user123, $price, _total)
+
+
+// module task 6
+
+// let name = "Alex";
+// let age = 20;
+// let favoriteFood = "Pizza";
+// let favoriteLanguage = "JavaScript";
+// let lovesCoding = true;
+
+// console.log("Hello!")
+// console.log("My name is" ,name);
+// console.log("I am",age , "year's old");
+// console.log("My favorite food is", favoriteFood);
+// console.log("My favorite Programming Language is", favoriteLanguage);
+// console.log("I love coding", lovesCoding);
+
+// module task 7
+
